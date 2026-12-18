@@ -1,0 +1,11 @@
+# Bahan mentah (tidak dipakai langsung oleh website)
+Gambar baru/
+*.zip
+*.docx
+*.HEIC
+*.heic
+
+# Sistem
+Thumbs.db
+Desktop.ini
+.DS_Store
